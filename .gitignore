@@ -1,0 +1,4 @@
+*.exe
+*.test
+/go/bin/
+/go/pkg/
